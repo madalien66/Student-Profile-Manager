@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,
+ initial-scale=1.0">
+ <title>Student Profile Manager</title>
+ <style>
+ body {
+ font-family: Arial, sans-serif;
+ margin: 20px;
+ text-align: center;
+ }
+ #profiles {
+ list-style: none;
+ padding: 0;
+ }
+ li {
+ 
+ padding:10px;
+  border:1pxsolid#ccc;
+  margin:5px0;
+  display:flex;
+  justify-content:space-between;
+  max-width:400px;
+  margin-left:auto;
+  margin-right:auto;
+ }
+ button {
+ padding:5px10px;
+  cursor:pointer;
+  background-color:#333;
+  color:white;
+  border:none;
+ }
+ button:hover{  background-color:#555;
+ }
+  </style>
+  </head>
+
+
+
+ <body>
+  <h1>Student Profile Manager</h1>
+  <button id="addProfile">Add New Profile</button>
+  <ul id="profiles"></ul>
+
+ 
+<button id="clearAll">Clear All</button>
+<ul id="profiles"></ul>
+
+
+  <script src="student-manager.js"></script>
+
+
+
+</body>
+</html>
